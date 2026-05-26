@@ -98,9 +98,10 @@ else:
 
 url = f"https://api.telegram.org/bot{TOKEN}/sendMessage"
 
-requests.get(url, params={
+response = requests.get(url, params={
     "chat_id": CHAT_ID,
     "text": message
 })
 
+print(response.json())
 print("텔레그램 전송 완료")
